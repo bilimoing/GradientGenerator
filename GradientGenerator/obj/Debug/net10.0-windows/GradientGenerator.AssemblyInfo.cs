@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("GradientGenerator")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+29d1647d05ea430bb20ff91a5c5493bc22171350")]
 [assembly: System.Reflection.AssemblyProductAttribute("GradientGenerator")]
 [assembly: System.Reflection.AssemblyTitleAttribute("GradientGenerator")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

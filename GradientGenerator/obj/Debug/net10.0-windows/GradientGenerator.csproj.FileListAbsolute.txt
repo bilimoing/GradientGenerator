@@ -19,3 +19,4 @@ E:\APP\GradientGenerator\GradientGenerator\GradientGenerator\obj\Debug\net10.0-w
 E:\APP\GradientGenerator\GradientGenerator\GradientGenerator\obj\Debug\net10.0-windows\ref\GradientGenerator.dll
 E:\APP\GradientGenerator\GradientGenerator\GradientGenerator\obj\Debug\net10.0-windows\ColorPickerWindow.baml
 E:\APP\GradientGenerator\GradientGenerator\GradientGenerator\obj\Debug\net10.0-windows\ColorPickerWindow.g.cs
+E:\APP\GradientGenerator\GradientGenerator\GradientGenerator\obj\Debug\net10.0-windows\GradientGenerator.sourcelink.json

@@ -1,4 +1,5 @@
-﻿using System.Globalization;
+﻿using System.Diagnostics;
+using System.Globalization;
 using System.Text;
 using System.Windows;
 using System.Windows.Controls;
@@ -63,6 +64,15 @@ public partial class MainWindow : Window
         }
 
         return false;
+    }
+
+    private void GithubButton_Click(object sender, RoutedEventArgs e)
+    {
+        Process.Start(new ProcessStartInfo
+        {
+            FileName = "https://github.com/bilimoing/GradientGenerator",
+            UseShellExecute = true
+        });
     }
 
     private void MinimizeButton_Click(object sender, RoutedEventArgs e)

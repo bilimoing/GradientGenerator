@@ -1,0 +1,2 @@
+E:\APP\GradientGenerator\GradientGenerator\GradientGenerator\bin\Release\net10.0-windows\win-x64\publish\GradientGenerator.pdb
+E:\APP\GradientGenerator\GradientGenerator\GradientGenerator\bin\Release\net10.0-windows\win-x64\publish\GradientGenerator.exe
